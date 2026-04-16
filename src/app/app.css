@@ -1,0 +1,29 @@
+.bg-red{
+    background-color: red;
+}
+
+.bg-black{
+    background-color: black;
+}
+
+.bg-green{    
+    background-color: green;
+}
+
+.btn{
+    color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+.count{
+    background: grey;
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+    margin: auto;
+}
