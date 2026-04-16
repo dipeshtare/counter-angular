@@ -2,8 +2,8 @@
 <div>
   <div style="text-align: center;">
     <h2 class="count">{{count}}</h2>
-    <button class="btn bg-red"(click)="countDecrement()">Decrement</button>
-    <button class="btn bg-green" (click)="countIncrement()">Increment</button>
-    <button class="btn bg-black" (click)="countReset()">Reset</button>
+    <button class="btn bg-red"(click)="handleCounter('minus')">Decrement</button>
+    <button class="btn bg-green" (click)="handleCounter('plus')">Increment</button>
+    <button class="btn bg-black" (click)="handleCounter('reset')">Reset</button>
   </div>
 </div>

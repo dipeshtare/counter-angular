@@ -11,18 +11,17 @@ import { NgClass } from "../../node_modules/@angular/common/types/_common_module
 export class App {
   count:number = 0;
 
-  countIncrement(){
-    this.count += 1;
-  }
-
-  countDecrement(){
-    if (this.count > 0){
-      this.count -= 1;
+  handleCounter(operation:string){
+    if (operation == 'plus'){
+      this.count += 1;
     }
-  }
-
-  countReset(){
-    if (this.count > 0){
+    else if(operation == 'minus'){
+      //Validation: The counter shall not go below 0 while doing decrement
+      if (this.count > 0){
+        this.count -= 1;
+      }
+    }
+    else{
       this.count = 0;
     }
   }
